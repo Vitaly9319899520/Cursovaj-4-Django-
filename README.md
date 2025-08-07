@@ -7,8 +7,7 @@
 
 Рекомендуется использовать PyCharm
 
-Ссылка для добавления проекта
-https://github.com/ViktoriaScheglowa/ProjectCourseDjango
+
 
 Для создания виртуального окружения и установки зависимостей используйте pip
 
